@@ -1,0 +1,22 @@
+{
+  "en": {
+    "info-water-glasses-tracker-title": "Today you have drunk",
+    "info-water-glasses-tracker-description": "{glassesWater, plural, =1 {glass} other {glasses}} of water",
+    "info-water-glasses-tracker-goal": "Your goal is {goalGlasses, plural, =1 {# glass} other {# glasses}} of water",
+    "info-water-glasses-tracker-resume": "You have {remainingGlasses , plural, =1 {# glass} other {# glasses}} of water left to reach your goal",
+    "info-water-glasses-tracker-daily-goal": "Daily water goal",
+    "info-water-glasses-tracker-message-ok": "Congratulations! You have reached your daily goal of water intake.",
+    "info-water-glasses-tracker-message-nok": "You have not reached your daily goal of water intake yet. Keep going!",
+    "info-water-glasses-tracker-message": "Come on, you can do it!"
+  },
+  "es": {
+    "info-water-glasses-tracker-title": "Hoy has bebido",
+    "info-water-glasses-tracker-description": "{glassesWater, plural, =1 {vaso} other {vasos}} de agua",
+    "info-water-glasses-tracker-goal": "Tu meta es {goalGlasses, plural, =1 {# vaso} other {# vasos}} de agua",
+    "info-water-glasses-tracker-resume": "Te {remainingGlasses , plural, =1 {falta # vaso} other {faltan # vasos}} de agua para cumplir tu meta",
+    "info-water-glasses-tracker-daily-goal": "Meta diaria de agua",
+    "info-water-glasses-tracker-message-ok": "¡Felicidades! Has alcanzado tu meta diaria de consumo de agua.",
+    "info-water-glasses-tracker-message-nok": "Aún no has alcanzado tu meta diaria de consumo de agua. ¡Sigue así!",
+    "info-water-glasses-tracker-message": "¡Anímate a beber agua!"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "index.js",
+      "declarations": [],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "WaterCounterBase",
+          "declaration": {
+            "name": "WaterCounterBase",
+            "module": "./src/WaterCounterBase.js"
+          }
+        }
+      ],
+      "entrypoint": "index.js",
+      "defaultEntrypoint": true
+    },
+    {
+      "kind": "javascript-module",
+      "path": "water-counter-base.js",
+      "declarations": [],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "water-counter-base",
+          "declaration": {
+            "name": "WaterCounterBase",
+            "module": "/src/WaterCounterBase.js"
+          }
+        }
+      ],
+      "entrypoint": "water-counter-base.js",
+      "defaultEntrypoint": false
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/WaterCounterBase.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "description": "![Lit component](https://img.shields.io/badge/Lit-component-blue.svg)\n\nThis component ...\n\nExample:\n\n```html\n  <water-counter-base></water-counter-base>\n```",
+          "name": "WaterCounterBase",
+          "members": [
+            {
+              "kind": "method",
+              "name": "incrementarContador",
+              "description": "incrementa en 1 por cada click en el boton de incrementar, actualiza el faltante"
+            },
+            {
+              "kind": "method",
+              "name": "decrementarContador",
+              "description": "decrementa en 1 por cada click en el boton de decrementar, actualiza el faltante"
+            },
+            {
+              "kind": "method",
+              "name": "resetContador",
+              "description": "resetea el contador y la meta a 0, actualiza el faltante"
+            },
+            {
+              "kind": "method",
+              "name": "actualizarMeta",
+              "parameters": [
+                {
+                  "name": "event",
+                  "description": "Actualiza la meta de vasos de agua a tomar, hace el recalculo y refresca la meta, faltante y cuantos vasos lleva",
+                  "type": {
+                    "text": "Event"
+                  }
+                }
+              ],
+              "type": {
+                "text": "CustomEvent"
+              }
+            },
+            {
+              "kind": "method",
+              "name": "actualizarFaltante",
+              "description": "actualiza el faltante de vasos de agua a tomar"
+            },
+            {
+              "kind": "method",
+              "name": "disabledButtonNext",
+              "description": "si la meta es 0 o el contador es mayor o igual a la meta, deshabilita el boton de incrementar",
+              "return": {
+                "type": {
+                  "text": ""
+                }
+              }
+            },
+            {
+              "kind": "method",
+              "name": "disabledButtonBack",
+              "description": "si la meta es 0 o el contador es menor o igual a 0, deshabilita el boton de decrementar",
+              "return": {
+                "type": {
+                  "text": ""
+                }
+              }
+            },
+            {
+              "kind": "method",
+              "name": "disabledButtonReset",
+              "description": "si la meta es 0, deshabilita el boton de resetear",
+              "return": {
+                "type": {
+                  "text": ""
+                }
+              }
+            },
+            {
+              "kind": "method",
+              "name": "isPremium",
+              "description": "Si no es premium, la meta siempre será 10"
+            },
+            {
+              "kind": "field",
+              "name": "contador",
+              "privacy": "public",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "attribute": "contador"
+            },
+            {
+              "kind": "field",
+              "name": "faltante",
+              "privacy": "public",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "attribute": "faltante"
+            },
+            {
+              "kind": "field",
+              "name": "meta",
+              "privacy": "public",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "attribute": "meta"
+            },
+            {
+              "kind": "field",
+              "name": "premium",
+              "privacy": "public",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "attribute": "premium"
+            }
+          ],
+          "events": [
+            {
+              "name": "water-counter-base-meta-updated",
+              "type": {
+                "text": "CustomEvent"
+              }
+            }
+          ],
+          "attributes": [
+            {
+              "name": "contador",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "fieldName": "contador"
+            },
+            {
+              "name": "faltante",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "fieldName": "faltante"
+            },
+            {
+              "name": "meta",
+              "type": {
+                "text": "number"
+              },
+              "default": "0",
+              "fieldName": "meta"
+            },
+            {
+              "name": "premium",
+              "type": {
+                "text": "boolean"
+              },
+              "default": "false",
+              "fieldName": "premium"
+            }
+          ],
+          "mixins": [
+            {
+              "name": "Intl",
+              "package": "@bbva-web-components/bbva-core-intl-mixin"
+            }
+          ],
+          "superclass": {
+            "name": "LitElement",
+            "package": "lit"
+          },
+          "tagName": "water-counter-base",
+          "customElement": true
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "custom-input",
+          "declaration": {
+            "name": "BbvaCoreInput",
+            "package": "@bbva-web-components/bbva-core-input"
+          }
+        },
+        {
+          "kind": "js",
+          "name": "WaterCounterBase",
+          "declaration": {
+            "name": "WaterCounterBase",
+            "module": "src/WaterCounterBase.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "src/water-counter-base.css.js",
+      "declarations": [
+        {
+          "kind": "js",
+          "name": "default",
+          "cssCustomProperties": []
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "default",
+          "declaration": {
+            "module": "src/water-counter-base.css.js"
+          }
+        }
+      ]
+    }
+  ],
+  "packageName": "@wather-counter/water-counter-base"
+}
